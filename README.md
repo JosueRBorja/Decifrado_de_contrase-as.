@@ -1,2 +1,15 @@
-# Decifrado_de_contrase-as.
-Josue Ramirez UIDE , El código se ejecuta abriendo el archivo que esta con la extensión  .py en este caso bruteforce.py . Ya tenido el archivo .py  se procede a introducir la contraseña  cabe recalcar que solo deber ser máximo 8 caracteres. El programa va generando varias combinaciones de manera consecutiva  hasta dar con la contraseña
+# Búsqueda exhaustiva · Laboratorio local
+
+Ejercicio que compara combinaciones con una contraseña de demostración introducida localmente.
+
+## Archivo principal
+
+[`bruteforce.py`](<bruteforce.py>) contiene el ejercicio. El repositorio conserva su nombre histórico para mantener los enlaces existentes.
+
+## Qué permite revisar
+
+Lee el punto de entrada, los datos de ejemplo y el resultado de la operación. Contrasta los datos de entrada con la salida antes de extender el ejercicio.
+
+## Alcance
+
+La búsqueda es combinatoria y puede tardar mucho. No representa una herramienta de recuperación de cuentas ni una evaluación de seguridad de servicios reales.
