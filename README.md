@@ -1,5 +1,11 @@
 # Búsqueda exhaustiva · Laboratorio local
 
+`python` · `education` · `security-awareness`
+
+> Las imágenes documentan un ejercicio de clase. No uses cuentas, sistemas externos ni credenciales reales.
+
+[Archivo principal](#archivo-principal) · [Qué permite revisar](#qué-permite-revisar) · [Alcance](#alcance)
+
 Ejercicio que compara combinaciones con una contraseña de demostración introducida localmente.
 
 ## Archivo principal
